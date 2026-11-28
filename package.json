@@ -11,6 +11,6 @@
     "build": "datamodels build"
   },
   "devDependencies": {
-    "@geolonia/datamodels": "0.4.1"
+    "@geolonia/datamodels": "0.4.2"
   }
 }
